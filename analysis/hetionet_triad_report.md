@@ -98,3 +98,41 @@ Top candidates Crizotinib, Menadione, Mebendazole, Idarubicin, Gemcitabine, **Si
 ## 5. Compounds established for atherosclerosis (Hetionet CtD)
 
 Niacin, Lovastatin, Pravastatin, Ezetimibe, Simvastatin, Rosuvastatin
+
+---
+
+## 6. The explicit dysbiosis / gut-barrier arm (NEW — addresses coverage gap)
+
+**Honest coverage statement:** Hetionet v1.0 and the Open Targets-based biolink pipeline **do not
+contain bacterial taxa nodes** (Hetionet is human-centric). Neither originally wired in the gut
+barrier. This arm adds it explicitly.
+
+### 6.1 Host gut-barrier genes (all present in Hetionet as real nodes)
+| Gene | Entrez | Role |
+|---|---|---|
+| TJP1 (ZO-1 / zonulin) | 7082 | tight junction scaffold; **the "zonulin" permeability gate** |
+| OCLN (occludin) | 100506658 | tight junction strand |
+| CLDN1, CLDN4 | 9076, 1364 | claudin strands |
+| JAM2, JAM3 | 58494, 83700 | junctional adhesion molecules |
+| MUC2, MUC5B, MUC20 | 4583, 727897, 200958 | intestinal mucin layer |
+| CDH1 (E-cadherin), CTNNB1 (β-catenin) | 999, 1499 | adherens junction / barrier |
+| PRKCD, PARD6A/B | 5580, 50855/84612 | polarity/barrier signaling |
+
+### 6.2 Hetionet-verified bridges to the triad (real 2-hop paths)
+- TJP1 —EGFR— TLR4 (zonulin→EGFR→TLR4)
+- OCLN —CSNK1E— TLR4
+- CLDN1 —HDAC6— ACE2 ; CLDN1 —EGR1— MAS1 ; CLDN1 —CREB3— FMO3
+- MUC2 —UBC— TLR4 ; JAM3 —UBC— TLR4
+- CTNNB1 —HDAC6— ACE2 ; CTNNB1 —EGFR— TLR4 ; CDH1 —CTSL— TLR4
+
+### 6.3 Curated microbial layer (dysbiosis taxa + products; NOT in Hetionet, from gut-heart literature)
+- **Pathobionts:** Escherichia, Enterococcus, Streptococcus, Parabacteroides → produce **LPS**, **flagellin**, **TMA**
+- **Commensals (protective SCFA):** Akkermansia muciniphila, Faecalibacterium prausnitzii, Roseburia, Bifidobacterium, Lactobacillus → **SCFA (butyrate)**
+- **Microbial-product → triad:** LPS→TLR4, Flagellin→TLR4, TMA→FMO3, SCFA→FFAR3
+- **Barrier breach:** TJP1/OCLN/CLDN1 → LPS/flagellin translocation; MUC2 → mucin degradation → pathobiont overgrowth
+
+### 6.4 Figure
+`fig_triad_full_gut_arm.png` — 3-column publication figure:
+**Gut lumen (dysbiosis) → Gut barrier (host zonulin/tight-junction/mucin) → Triad core**, with
+curated microbial edges (teal), barrier-breach edges (red), microbial-product→receptor edges
+(teal bold), and Hetionet-verified bridges (orange dashed).

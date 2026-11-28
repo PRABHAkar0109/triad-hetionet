@@ -1,0 +1,241 @@
+{
+"nodes": [
+{
+"n": "Bicellular tight junction",
+"nt": "cc"
+},
+{
+"n": "Tight junction interactions",
+"nt": "pw"
+},
+{
+"n": "TJP1",
+"nt": "product"
+},
+{
+"n": "TJP2",
+"nt": "host_barrier"
+},
+{
+"n": "OCLN",
+"nt": "product"
+},
+{
+"n": "JAM2",
+"nt": "host_barrier"
+},
+{
+"n": "JAM3",
+"nt": "host_barrier"
+},
+{
+"n": "MUC2",
+"nt": "product"
+},
+{
+"n": "MUC5B",
+"nt": "host_barrier"
+},
+{
+"n": "MUC20",
+"nt": "host_barrier"
+},
+{
+"n": "CLDN1",
+"nt": "product"
+},
+{
+"n": "CLDN4",
+"nt": "host_barrier"
+},
+{
+"n": "CDH1",
+"nt": "host_barrier"
+},
+{
+"n": "CTNNB1",
+"nt": "host_barrier"
+},
+{
+"n": "PRKCD",
+"nt": "host_barrier"
+},
+{
+"n": "PARD6A",
+"nt": "host_barrier"
+},
+{
+"n": "PARD6B",
+"nt": "host_barrier"
+},
+{
+"n": "LPS (lipopolysaccharide)",
+"nt": "product"
+},
+{
+"n": "Flagellin",
+"nt": "product"
+},
+{
+"n": "TLR4",
+"nt": "product"
+},
+{
+"n": "Akkermansia muciniphila",
+"nt": "bacterial"
+},
+{
+"n": "Mucin degradation",
+"nt": "product"
+},
+{
+"n": "Escherichia (pathobiont)",
+"nt": "bacterial"
+},
+{
+"n": "TMA (gut)",
+"nt": "product"
+},
+{
+"n": "TMAO (circulating)",
+"nt": "product"
+},
+{
+"n": "FMO3",
+"nt": "product"
+},
+{
+"n": "Parabacteroides",
+"nt": "bacterial"
+},
+{
+"n": "SCFA (butyrate/propionate)",
+"nt": "product"
+},
+{
+"n": "FFAR3",
+"nt": "product"
+},
+{
+"n": "Faecalibacterium prausnitzii",
+"nt": "bacterial"
+},
+{
+"n": "Roseburia",
+"nt": "bacterial"
+},
+{
+"n": "Bifidobacterium",
+"nt": "bacterial"
+},
+{
+"n": "Lactobacillus",
+"nt": "bacterial"
+},
+{
+"n": "ACE2",
+"nt": "seed"
+},
+{
+"n": "MAS1",
+"nt": "seed"
+}
+],
+"edges": [
+{
+"a": "TJP1",
+"b": "LPS (lipopolysaccharide)",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "TJP1",
+"b": "Flagellin",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "OCLN",
+"b": "LPS (lipopolysaccharide)",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "MUC2",
+"b": "Akkermansia muciniphila",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "MUC2",
+"b": "Mucin degradation",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "CLDN1",
+"b": "LPS (lipopolysaccharide)",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "LPS (lipopolysaccharide)",
+"b": "TLR4",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "Flagellin",
+"b": "TLR4",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "Akkermansia muciniphila",
+"b": "SCFA (butyrate/propionate)",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "Mucin degradation",
+"b": "Escherichia (pathobiont)",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "Escherichia (pathobiont)",
+"b": "TMA (gut)",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "TMA (gut)",
+"b": "TMAO (circulating)",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "TMA (gut)",
+"b": "FMO3",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "TMA (gut)",
+"b": "Parabacteroides",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "SCFA (butyrate/propionate)",
+"b": "FFAR3",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "SCFA (butyrate/propionate)",
+"b": "Faecalibacterium prausnitzii",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "SCFA (butyrate/propionate)",
+"b": "Roseburia",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "SCFA (butyrate/propionate)",
+"b": "Bifidobacterium",
+"k": "CURATED-BRIDGE"
+},
+{
+"a": "SCFA (butyrate/propionate)",
+"b": "Lactobacillus",
+"k": "CURATED-BRIDGE"
+}
+]
+}
