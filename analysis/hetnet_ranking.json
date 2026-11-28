@@ -1,0 +1,678 @@
+{
+ "expanded_gene_count": 565,
+ "top_targets_by_centrality": [
+  [
+   "SERPINC1",
+   462,
+   0.0006
+  ],
+  [
+   "CRP",
+   1401,
+   0.0006
+  ],
+  [
+   "APOA2",
+   336,
+   0.0006
+  ],
+  [
+   "APOC3",
+   345,
+   0.0006
+  ],
+  [
+   "CCL5",
+   6352,
+   0.0006
+  ],
+  [
+   "NAMPT",
+   10135,
+   0.0006
+  ],
+  [
+   "IGF2",
+   3481,
+   0.0006
+  ],
+  [
+   "AGT",
+   183,
+   0.0006
+  ],
+  [
+   "CAV1",
+   857,
+   0.0006
+  ],
+  [
+   "IFNG",
+   3458,
+   0.0006
+  ],
+  [
+   "PON1",
+   5444,
+   0.0006
+  ],
+  [
+   "CCL2",
+   6347,
+   0.0006
+  ],
+  [
+   "F7",
+   2155,
+   0.0006
+  ],
+  [
+   "AHR",
+   196,
+   0.0006
+  ],
+  [
+   "TNF",
+   7124,
+   0.0006
+  ],
+  [
+   "UBN2",
+   254048,
+   0.0006
+  ],
+  [
+   "IL18",
+   3606,
+   0.0006
+  ],
+  [
+   "APOA1",
+   335,
+   0.0006
+  ],
+  [
+   "CCL4",
+   6351,
+   0.0006
+  ],
+  [
+   "ELN",
+   2006,
+   0.0006
+  ],
+  [
+   "UTS2",
+   10911,
+   0.0006
+  ],
+  [
+   "SCARB2",
+   950,
+   0.0006
+  ],
+  [
+   "CD40LG",
+   959,
+   0.0006
+  ],
+  [
+   "CD68",
+   968,
+   0.0006
+  ],
+  [
+   "CST3",
+   1471,
+   0.0006
+  ],
+  [
+   "CETP",
+   1071,
+   0.0006
+  ],
+  [
+   "AGER",
+   177,
+   0.0006
+  ],
+  [
+   "NOX4",
+   50507,
+   0.0006
+  ],
+  [
+   "HSPA1B",
+   3304,
+   0.0006
+  ],
+  [
+   "IL6",
+   3569,
+   0.0006
+  ],
+  [
+   "SPP1",
+   6696,
+   0.0006
+  ],
+  [
+   "PDGFB",
+   5155,
+   0.0006
+  ],
+  [
+   "ABCA1",
+   19,
+   0.0006
+  ],
+  [
+   "SCARB1",
+   949,
+   0.0006
+  ],
+  [
+   "CD40",
+   958,
+   0.0006
+  ],
+  [
+   "ESR1",
+   2099,
+   0.0006
+  ],
+  [
+   "SELP",
+   6403,
+   0.0006
+  ],
+  [
+   "ABCG8",
+   64241,
+   0.0006
+  ],
+  [
+   "GPX1",
+   2876,
+   0.0006
+  ],
+  [
+   "CLU",
+   1191,
+   0.0006
+  ],
+  [
+   "MMP9",
+   4318,
+   0.0006
+  ],
+  [
+   "PLTP",
+   5360,
+   0.0006
+  ],
+  [
+   "ICAM1",
+   3383,
+   0.0006
+  ],
+  [
+   "LTA4H",
+   4048,
+   0.0006
+  ],
+  [
+   "MMP2",
+   4313,
+   0.0006
+  ],
+  [
+   "TGFB1",
+   7040,
+   0.0006
+  ],
+  [
+   "LCAT",
+   3931,
+   0.0006
+  ],
+  [
+   "BGN",
+   633,
+   0.0006
+  ],
+  [
+   "NOS2",
+   4843,
+   0.0006
+  ],
+  [
+   "CYP7A1",
+   1581,
+   0.0006
+  ]
+ ],
+ "top_compounds": [
+  {
+   "name": "Crizotinib",
+   "id": "DB08865",
+   "evidence": 66,
+   "n_targets": 65,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Menadione",
+   "id": "DB00170",
+   "evidence": 61,
+   "n_targets": 61,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Mebendazole",
+   "id": "DB00643",
+   "evidence": 52,
+   "n_targets": 52,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Idarubicin",
+   "id": "DB01177",
+   "evidence": 49,
+   "n_targets": 49,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Gemcitabine",
+   "id": "DB00441",
+   "evidence": 48,
+   "n_targets": 48,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Sirolimus",
+   "id": "DB00877",
+   "evidence": 43,
+   "n_targets": 43,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Irinotecan",
+   "id": "DB00762",
+   "evidence": 41,
+   "n_targets": 41,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Dabrafenib",
+   "id": "DB08912",
+   "evidence": 39,
+   "n_targets": 39,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Afatinib",
+   "id": "DB08916",
+   "evidence": 39,
+   "n_targets": 39,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Trametinib",
+   "id": "DB08911",
+   "evidence": 34,
+   "n_targets": 34,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Nilotinib",
+   "id": "DB04868",
+   "evidence": 33,
+   "n_targets": 33,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Sunitinib",
+   "id": "DB01268",
+   "evidence": 31,
+   "n_targets": 30,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Gefitinib",
+   "id": "DB00317",
+   "evidence": 30,
+   "n_targets": 30,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Estriol",
+   "id": "DB04573",
+   "evidence": 29,
+   "n_targets": 29,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Tretinoin",
+   "id": "DB00755",
+   "evidence": 27,
+   "n_targets": 27,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Isotretinoin",
+   "id": "DB00982",
+   "evidence": 26,
+   "n_targets": 26,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Alitretinoin",
+   "id": "DB00523",
+   "evidence": 26,
+   "n_targets": 26,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Erlotinib",
+   "id": "DB00530",
+   "evidence": 22,
+   "n_targets": 22,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Biperiden",
+   "id": "DB00810",
+   "evidence": 21,
+   "n_targets": 21,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Clopidogrel",
+   "id": "DB00758",
+   "evidence": 19,
+   "n_targets": 19,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Amodiaquine",
+   "id": "DB00613",
+   "evidence": 18,
+   "n_targets": 18,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Cefixime",
+   "id": "DB00671",
+   "evidence": 15,
+   "n_targets": 15,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Flunisolide",
+   "id": "DB00180",
+   "evidence": 15,
+   "n_targets": 15,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Flurandrenolide",
+   "id": "DB00846",
+   "evidence": 14,
+   "n_targets": 14,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Loperamide",
+   "id": "DB00836",
+   "evidence": 13,
+   "n_targets": 13,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Ipratropium bromide",
+   "id": "DB00332",
+   "evidence": 12,
+   "n_targets": 12,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Tacrolimus",
+   "id": "DB00864",
+   "evidence": 8,
+   "n_targets": 8,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Glyburide",
+   "id": "DB01016",
+   "evidence": 8,
+   "n_targets": 8,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Glipizide",
+   "id": "DB01067",
+   "evidence": 8,
+   "n_targets": 8,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Mifepristone",
+   "id": "DB00834",
+   "evidence": 6,
+   "n_targets": 6,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Hydrochlorothiazide",
+   "id": "DB00999",
+   "evidence": 6,
+   "n_targets": 6,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Naloxone",
+   "id": "DB01183",
+   "evidence": 4,
+   "n_targets": 4,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Tolbutamide",
+   "id": "DB01124",
+   "evidence": 3,
+   "n_targets": 3,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Buspirone",
+   "id": "DB00490",
+   "evidence": 2,
+   "n_targets": 2,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Butenafine",
+   "id": "DB01091",
+   "evidence": 2,
+   "n_targets": 2,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Riboflavin",
+   "id": "DB00140",
+   "evidence": 2,
+   "n_targets": 2,
+   "n_seed_targets": 1
+  },
+  {
+   "name": "Niclosamide",
+   "id": "DB06803",
+   "evidence": 68,
+   "n_targets": 68,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Perhexiline",
+   "id": "DB01074",
+   "evidence": 61,
+   "n_targets": 61,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Vinblastine",
+   "id": "DB00570",
+   "evidence": 60,
+   "n_targets": 60,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Homoharringtonine",
+   "id": "DB04865",
+   "evidence": 57,
+   "n_targets": 57,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Digoxin",
+   "id": "DB00390",
+   "evidence": 56,
+   "n_targets": 56,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Fulvestrant",
+   "id": "DB00947",
+   "evidence": 54,
+   "n_targets": 54,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Doxorubicin",
+   "id": "DB00997",
+   "evidence": 53,
+   "n_targets": 53,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Ouabain",
+   "id": "DB01092",
+   "evidence": 53,
+   "n_targets": 53,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Raloxifene",
+   "id": "DB00481",
+   "evidence": 52,
+   "n_targets": 52,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Digitoxin",
+   "id": "DB01396",
+   "evidence": 52,
+   "n_targets": 52,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Thioridazine",
+   "id": "DB00679",
+   "evidence": 52,
+   "n_targets": 52,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Topotecan",
+   "id": "DB01030",
+   "evidence": 49,
+   "n_targets": 49,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Everolimus",
+   "id": "DB01590",
+   "evidence": 49,
+   "n_targets": 49,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Dactinomycin",
+   "id": "DB00970",
+   "evidence": 48,
+   "n_targets": 48,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Epirubicin",
+   "id": "DB00445",
+   "evidence": 47,
+   "n_targets": 47,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Podofilox",
+   "id": "DB01179",
+   "evidence": 47,
+   "n_targets": 47,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Cerulenin",
+   "id": "DB01034",
+   "evidence": 46,
+   "n_targets": 46,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Teniposide",
+   "id": "DB00444",
+   "evidence": 46,
+   "n_targets": 46,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Quinacrine",
+   "id": "DB01103",
+   "evidence": 46,
+   "n_targets": 46,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Bortezomib",
+   "id": "DB00188",
+   "evidence": 46,
+   "n_targets": 45,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Dasatinib",
+   "id": "DB01254",
+   "evidence": 46,
+   "n_targets": 45,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Cyclosporine",
+   "id": "DB00091",
+   "evidence": 46,
+   "n_targets": 46,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Mitoxantrone",
+   "id": "DB01204",
+   "evidence": 44,
+   "n_targets": 44,
+   "n_seed_targets": 0
+  },
+  {
+   "name": "Pitavastatin",
+   "id": "DB08860",
+   "evidence": 43,
+   "n_targets": 42,
+   "n_seed_targets": 0
+  }
+ ],
+ "compound_touching_count": 1028
+}

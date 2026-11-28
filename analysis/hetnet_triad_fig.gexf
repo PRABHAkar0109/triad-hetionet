@@ -1,0 +1,1973 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-29">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="1" title="t" type="string" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="nt" type="string" />
+    </attributes>
+    <nodes>
+      <node id="Atherosclerosis" label="Atherosclerosis">
+        <attvalues>
+          <attvalue for="0" value="disease" />
+        </attvalues>
+      </node>
+      <node id="ACE2" label="ACE2">
+        <attvalues>
+          <attvalue for="0" value="seed" />
+        </attvalues>
+      </node>
+      <node id="MAS1" label="MAS1">
+        <attvalues>
+          <attvalue for="0" value="seed" />
+        </attvalues>
+      </node>
+      <node id="FMO3" label="FMO3">
+        <attvalues>
+          <attvalue for="0" value="seed" />
+        </attvalues>
+      </node>
+      <node id="TLR4" label="TLR4">
+        <attvalues>
+          <attvalue for="0" value="seed" />
+        </attvalues>
+      </node>
+      <node id="FFAR3" label="FFAR3">
+        <attvalues>
+          <attvalue for="0" value="seed" />
+        </attvalues>
+      </node>
+      <node id="UBC" label="UBC">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="APP" label="APP">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="PCNA" label="PCNA">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="RPS4Y1" label="RPS4Y1">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="CDC20" label="CDC20">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="MCOLN1" label="MCOLN1">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="TIMM9" label="TIMM9">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="MIF" label="MIF">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="MAL" label="MAL">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="SATB1" label="SATB1">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="GDF15" label="GDF15">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="ESR1" label="ESR1">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="MRPL12" label="MRPL12">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="MTHFD2" label="MTHFD2">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="CDK6" label="CDK6">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="TNIP1" label="TNIP1">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="AKT1" label="AKT1">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="RELB" label="RELB">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="HDAC6" label="HDAC6">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="COL11A1" label="COL11A1">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="ATP6V1D" label="ATP6V1D">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="EGR1" label="EGR1">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="CTSL" label="CTSL">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="HMOX1" label="HMOX1">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="EGFR" label="EGFR">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="SPP1" label="SPP1">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="TXLNA" label="TXLNA">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="VPS28" label="VPS28">
+        <attvalues>
+          <attvalue for="0" value="target" />
+        </attvalues>
+      </node>
+      <node id="Isotretinoin" label="Isotretinoin">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Erlotinib" label="Erlotinib">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Menadione" label="Menadione">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Idarubicin" label="Idarubicin">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Flunisolide" label="Flunisolide">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Clopidogrel" label="Clopidogrel">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Ipratropium bromide" label="Ipratropium bromide">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Dasatinib" label="Dasatinib">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Trametinib" label="Trametinib">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Hydrochlorothiazide" label="Hydrochlorothiazide">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Cefixime" label="Cefixime">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Glyburide" label="Glyburide">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Glipizide" label="Glipizide">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Moexipril" label="Moexipril">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Cimetidine" label="Cimetidine">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Nilotinib" label="Nilotinib">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Gefitinib" label="Gefitinib">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Voriconazole" label="Voriconazole">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Mifepristone" label="Mifepristone">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Lisinopril" label="Lisinopril">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Gemcitabine" label="Gemcitabine">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+      <node id="Buspirone" label="Buspirone">
+        <attvalues>
+          <attvalue for="0" value="compound" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Atherosclerosis" target="ESR1" id="0">
+        <attvalues>
+          <attvalue for="1" value="DaG" />
+        </attvalues>
+      </edge>
+      <edge source="Atherosclerosis" target="SPP1" id="1">
+        <attvalues>
+          <attvalue for="1" value="DaG" />
+        </attvalues>
+      </edge>
+      <edge source="Atherosclerosis" target="HMOX1" id="2">
+        <attvalues>
+          <attvalue for="1" value="DaG" />
+        </attvalues>
+      </edge>
+      <edge source="Atherosclerosis" target="TLR4" id="3">
+        <attvalues>
+          <attvalue for="1" value="DaG" />
+        </attvalues>
+      </edge>
+      <edge source="Atherosclerosis" target="AKT1" id="4">
+        <attvalues>
+          <attvalue for="1" value="DaG" />
+        </attvalues>
+      </edge>
+      <edge source="ACE2" target="Moexipril" id="5">
+        <attvalues>
+          <attvalue for="1" value="CbG" />
+        </attvalues>
+      </edge>
+      <edge source="ACE2" target="HDAC6" id="6">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="ACE2" target="Lisinopril" id="7">
+        <attvalues>
+          <attvalue for="1" value="CbG" />
+        </attvalues>
+      </edge>
+      <edge source="MAS1" target="TNIP1" id="8">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MAS1" target="EGR1" id="9">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MAS1" target="RELB" id="10">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="FMO3" target="Cimetidine" id="11">
+        <attvalues>
+          <attvalue for="1" value="CbG" />
+        </attvalues>
+      </edge>
+      <edge source="FMO3" target="Dasatinib" id="12">
+        <attvalues>
+          <attvalue for="1" value="CbG" />
+        </attvalues>
+      </edge>
+      <edge source="FMO3" target="Voriconazole" id="13">
+        <attvalues>
+          <attvalue for="1" value="CbG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="HMOX1" id="14">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Mifepristone" id="15">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="EGFR" id="16">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Gefitinib" id="17">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Ipratropium bromide" id="18">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="SATB1" id="19">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="APP" id="20">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="CTSL" id="21">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="MRPL12" id="22">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Menadione" id="23">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Glyburide" id="24">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="CDC20" id="25">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Cefixime" id="26">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Buspirone" id="27">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="TXLNA" id="28">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Idarubicin" id="29">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="MTHFD2" id="30">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="MAL" id="31">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="COL11A1" id="32">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="TIMM9" id="33">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="ESR1" id="34">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Nilotinib" id="35">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Trametinib" id="36">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Clopidogrel" id="37">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Isotretinoin" id="38">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Glipizide" id="39">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="MIF" id="40">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Hydrochlorothiazide" id="41">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="GDF15" id="42">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="UBC" id="43">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="CDK6" id="44">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Gemcitabine" id="45">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="ATP6V1D" id="46">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="PCNA" id="47">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="MCOLN1" id="48">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="SPP1" id="49">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="RPS4Y1" id="50">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Erlotinib" id="51">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TLR4" target="Flunisolide" id="52">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="FFAR3" target="VPS28" id="53">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="RELB" id="54">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="TNIP1" id="55">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="COL11A1" id="56">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="ATP6V1D" id="57">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="VPS28" id="58">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="HDAC6" id="59">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="CDC20" id="60">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="PCNA" id="61">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="CTSL" id="62">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="TXLNA" id="63">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="HMOX1" id="64">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="MRPL12" id="65">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="MTHFD2" id="66">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="SATB1" id="67">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="ESR1" id="68">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="GDF15" id="69">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="TIMM9" id="70">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="APP" id="71">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="MIF" id="72">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="CDK6" id="73">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="AKT1" id="74">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="RPS4Y1" id="75">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="UBC" target="EGFR" id="76">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="APP" target="CDC20" id="77">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="APP" target="MCOLN1" id="78">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="APP" target="AKT1" id="79">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="APP" target="HDAC6" id="80">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="TXLNA" id="81">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="Dasatinib" id="82">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="VPS28" id="83">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="ATP6V1D" id="84">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="EGFR" id="85">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="Glipizide" id="86">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="Idarubicin" id="87">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="Flunisolide" id="88">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="AKT1" id="89">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="RELB" id="90">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="TIMM9" id="91">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="CTSL" id="92">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="Hydrochlorothiazide" id="93">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="Gefitinib" id="94">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="Erlotinib" id="95">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="CDK6" id="96">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="Trametinib" id="97">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="MCOLN1" id="98">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="Clopidogrel" id="99">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="MTHFD2" id="100">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="SPP1" id="101">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="ESR1" id="102">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="HDAC6" id="103">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="Gemcitabine" id="104">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="Nilotinib" id="105">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="RPS4Y1" id="106">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="PCNA" target="Menadione" id="107">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="ATP6V1D" id="108">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="Cefixime" id="109">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="Gemcitabine" id="110">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="Menadione" id="111">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="SPP1" id="112">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="Dasatinib" id="113">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="Nilotinib" id="114">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="Ipratropium bromide" id="115">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="EGFR" id="116">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="Erlotinib" id="117">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="Clopidogrel" id="118">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="AKT1" id="119">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="Idarubicin" id="120">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="CTSL" id="121">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="TNIP1" id="122">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="Isotretinoin" id="123">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="MTHFD2" id="124">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="CDK6" id="125">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="Gefitinib" id="126">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="RPS4Y1" target="TIMM9" id="127">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="VPS28" id="128">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="Idarubicin" id="129">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="SATB1" id="130">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="Menadione" id="131">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="SPP1" id="132">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="Nilotinib" id="133">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="ATP6V1D" id="134">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="MTHFD2" id="135">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="EGFR" id="136">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="Gefitinib" id="137">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="Dasatinib" id="138">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="Erlotinib" id="139">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="MCOLN1" id="140">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="MAL" id="141">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="CTSL" id="142">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="AKT1" id="143">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="Gemcitabine" id="144">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="ESR1" id="145">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="HMOX1" id="146">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="HDAC6" id="147">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDC20" target="CDK6" id="148">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="CTSL" id="149">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="Idarubicin" id="150">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="VPS28" id="151">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="EGR1" id="152">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="MIF" id="153">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="CDK6" id="154">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="GDF15" id="155">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="ESR1" id="156">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="TXLNA" id="157">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="HDAC6" id="158">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="Dasatinib" id="159">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="SATB1" id="160">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="AKT1" id="161">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="HMOX1" id="162">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="TNIP1" id="163">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="Menadione" id="164">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="MCOLN1" target="Trametinib" id="165">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="HDAC6" id="166">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="CDK6" id="167">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="ATP6V1D" id="168">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="Gefitinib" id="169">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="TNIP1" id="170">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="Ipratropium bromide" id="171">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="AKT1" id="172">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="SATB1" id="173">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="CTSL" id="174">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="ESR1" id="175">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="Idarubicin" id="176">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="Isotretinoin" id="177">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="SPP1" id="178">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="Dasatinib" id="179">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="Nilotinib" id="180">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="Trametinib" id="181">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="Gemcitabine" id="182">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="Erlotinib" id="183">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="Menadione" id="184">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="EGFR" id="185">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TIMM9" target="Glipizide" id="186">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="Glipizide" id="187">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="SPP1" id="188">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="TNIP1" id="189">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="SATB1" id="190">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="EGFR" id="191">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="Gefitinib" id="192">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="MAL" id="193">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="VPS28" id="194">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="MTHFD2" id="195">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="Clopidogrel" id="196">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="Menadione" id="197">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="CDK6" id="198">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="HDAC6" id="199">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="ATP6V1D" id="200">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="Cefixime" id="201">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="Gemcitabine" id="202">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MIF" target="AKT1" id="203">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MAL" target="Isotretinoin" id="204">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="MAL" target="Ipratropium bromide" id="205">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="MAL" target="CDK6" id="206">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MAL" target="EGFR" id="207">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MAL" target="Erlotinib" id="208">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="MAL" target="Nilotinib" id="209">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="MAL" target="Idarubicin" id="210">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="MAL" target="EGR1" id="211">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MAL" target="Gemcitabine" id="212">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="MAL" target="VPS28" id="213">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MAL" target="Cefixime" id="214">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="SATB1" target="Gefitinib" id="215">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="SATB1" target="VPS28" id="216">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="SATB1" target="ESR1" id="217">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="SATB1" target="TNIP1" id="218">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="SATB1" target="Trametinib" id="219">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="SATB1" target="CDK6" id="220">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="SATB1" target="EGFR" id="221">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="SATB1" target="Dasatinib" id="222">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="SATB1" target="MTHFD2" id="223">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="GDF15" target="Trametinib" id="224">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="GDF15" target="MTHFD2" id="225">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="GDF15" target="Flunisolide" id="226">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="GDF15" target="Idarubicin" id="227">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="GDF15" target="TNIP1" id="228">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="GDF15" target="Ipratropium bromide" id="229">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="GDF15" target="SPP1" id="230">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="GDF15" target="CDK6" id="231">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="GDF15" target="EGFR" id="232">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="GDF15" target="Hydrochlorothiazide" id="233">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="ESR1" target="SPP1" id="234">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="ESR1" target="CTSL" id="235">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="ESR1" target="AKT1" id="236">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="ESR1" target="EGFR" id="237">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="ESR1" target="TNIP1" id="238">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MRPL12" target="Dasatinib" id="239">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MRPL12" target="AKT1" id="240">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MRPL12" target="Gemcitabine" id="241">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MRPL12" target="Idarubicin" id="242">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MRPL12" target="CDK6" id="243">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MRPL12" target="MTHFD2" id="244">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MRPL12" target="Gefitinib" id="245">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MRPL12" target="HDAC6" id="246">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MRPL12" target="Menadione" id="247">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MRPL12" target="TNIP1" id="248">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MRPL12" target="Erlotinib" id="249">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MRPL12" target="SPP1" id="250">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MRPL12" target="EGFR" id="251">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MRPL12" target="Clopidogrel" id="252">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MTHFD2" target="EGR1" id="253">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="MTHFD2" target="Cefixime" id="254">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MTHFD2" target="Gefitinib" id="255">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MTHFD2" target="Isotretinoin" id="256">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MTHFD2" target="Mifepristone" id="257">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="MTHFD2" target="Hydrochlorothiazide" id="258">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="MTHFD2" target="COL11A1" id="259">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDK6" target="Gefitinib" id="260">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="CDK6" target="EGR1" id="261">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="CDK6" target="Mifepristone" id="262">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="CDK6" target="AKT1" id="263">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDK6" target="ATP6V1D" id="264">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDK6" target="VPS28" id="265">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDK6" target="RELB" id="266">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDK6" target="SPP1" id="267">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDK6" target="TXLNA" id="268">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="CDK6" target="Glyburide" id="269">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TNIP1" target="AKT1" id="270">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TNIP1" target="SPP1" id="271">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TNIP1" target="Nilotinib" id="272">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TNIP1" target="VPS28" id="273">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TNIP1" target="RELB" id="274">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="TNIP1" target="TXLNA" id="275">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="TNIP1" target="EGR1" id="276">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="AKT1" target="HMOX1" id="277">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="AKT1" target="RELB" id="278">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="AKT1" target="COL11A1" id="279">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="AKT1" target="EGR1" id="280">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="AKT1" target="SPP1" id="281">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="AKT1" target="EGFR" id="282">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="AKT1" target="Isotretinoin" id="283">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="RELB" target="HDAC6" id="284">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="RELB" target="CTSL" id="285">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="RELB" target="EGR1" id="286">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="RELB" target="Idarubicin" id="287">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="RELB" target="TXLNA" id="288">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="RELB" target="Menadione" id="289">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="RELB" target="Nilotinib" id="290">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="RELB" target="VPS28" id="291">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="RELB" target="Clopidogrel" id="292">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="RELB" target="Gemcitabine" id="293">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="HDAC6" target="EGR1" id="294">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="HDAC6" target="EGFR" id="295">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="HDAC6" target="TXLNA" id="296">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="HDAC6" target="VPS28" id="297">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="HDAC6" target="Trametinib" id="298">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="HDAC6" target="Dasatinib" id="299">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="HDAC6" target="SPP1" id="300">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="HDAC6" target="COL11A1" id="301">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="COL11A1" target="EGFR" id="302">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="COL11A1" target="Dasatinib" id="303">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="COL11A1" target="Menadione" id="304">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="COL11A1" target="Idarubicin" id="305">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="COL11A1" target="SPP1" id="306">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="COL11A1" target="Isotretinoin" id="307">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="COL11A1" target="Nilotinib" id="308">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="ATP6V1D" target="Isotretinoin" id="309">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="ATP6V1D" target="VPS28" id="310">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="ATP6V1D" target="Mifepristone" id="311">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="ATP6V1D" target="Ipratropium bromide" id="312">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="ATP6V1D" target="Gefitinib" id="313">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="ATP6V1D" target="Dasatinib" id="314">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="EGR1" target="EGFR" id="315">
+        <attvalues>
+          <attvalue for="1" value="G" />
+        </attvalues>
+      </edge>
+      <edge source="EGR1" target="Menadione" id="316">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="EGR1" target="Gemcitabine" id="317">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="CTSL" target="Isotretinoin" id="318">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="CTSL" target="Menadione" id="319">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="CTSL" target="Dasatinib" id="320">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="HMOX1" target="Trametinib" id="321">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="HMOX1" target="Menadione" id="322">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="HMOX1" target="Isotretinoin" id="323">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="HMOX1" target="Idarubicin" id="324">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="HMOX1" target="VPS28" id="325">
+        <attvalues>
+          <attvalue for="1" value="" />
+        </attvalues>
+      </edge>
+      <edge source="EGFR" target="Erlotinib" id="326">
+        <attvalues>
+          <attvalue for="1" value="CbG" />
+        </attvalues>
+      </edge>
+      <edge source="EGFR" target="Gefitinib" id="327">
+        <attvalues>
+          <attvalue for="1" value="CbG" />
+        </attvalues>
+      </edge>
+      <edge source="SPP1" target="Menadione" id="328">
+        <attvalues>
+          <attvalue for="1" value="CuG" />
+        </attvalues>
+      </edge>
+      <edge source="TXLNA" target="Menadione" id="329">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="TXLNA" target="Cefixime" id="330">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="TXLNA" target="Idarubicin" id="331">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="TXLNA" target="Clopidogrel" id="332">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="VPS28" target="Ipratropium bromide" id="333">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+      <edge source="VPS28" target="Gemcitabine" id="334">
+        <attvalues>
+          <attvalue for="1" value="CdG" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

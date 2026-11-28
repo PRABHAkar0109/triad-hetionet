@@ -1,0 +1,443 @@
+[
+ {
+  "target": "ACE2",
+  "target_entrez": 59272,
+  "compound": "Moexipril",
+  "drugbank": "DB00691",
+  "metaedge": "CbG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "ACE2",
+  "target_entrez": 59272,
+  "compound": "Lisinopril",
+  "drugbank": "DB00722",
+  "metaedge": "CbG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "ACE2",
+  "target_entrez": 59272,
+  "compound": "Quinacrine",
+  "drugbank": "DB01103",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "CUTC",
+  "target_entrez": 51076,
+  "compound": "Quinacrine",
+  "drugbank": "DB01103",
+  "metaedge": "CdG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "FMO3",
+  "target_entrez": 2328,
+  "compound": "Cimetidine",
+  "drugbank": "DB00501",
+  "metaedge": "CbG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "FMO3",
+  "target_entrez": 2328,
+  "compound": "Vandetanib",
+  "drugbank": "DB05294",
+  "metaedge": "CbG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "FMO3",
+  "target_entrez": 2328,
+  "compound": "Dasatinib",
+  "drugbank": "DB01254",
+  "metaedge": "CbG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "FMO3",
+  "target_entrez": 2328,
+  "compound": "Olanzapine",
+  "drugbank": "DB00334",
+  "metaedge": "CbG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "FMO3",
+  "target_entrez": 2328,
+  "compound": "Almotriptan",
+  "drugbank": "DB00918",
+  "metaedge": "CbG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "FMO3",
+  "target_entrez": 2328,
+  "compound": "Dapsone",
+  "drugbank": "DB00250",
+  "metaedge": "CbG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "FMO3",
+  "target_entrez": 2328,
+  "compound": "Voriconazole",
+  "drugbank": "DB00582",
+  "metaedge": "CbG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "FMO3",
+  "target_entrez": 2328,
+  "compound": "Tamoxifen",
+  "drugbank": "DB00675",
+  "metaedge": "CbG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "FMO3",
+  "target_entrez": 2328,
+  "compound": "Clozapine",
+  "drugbank": "DB00363",
+  "metaedge": "CbG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Mifepristone",
+  "drugbank": "DB00834",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Estriol",
+  "drugbank": "DB04573",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Amodiaquine",
+  "drugbank": "DB00613",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Gefitinib",
+  "drugbank": "DB00317",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Ipratropium bromide",
+  "drugbank": "DB00332",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Flurandrenolide",
+  "drugbank": "DB00846",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Tolbutamide",
+  "drugbank": "DB01124",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Menadione",
+  "drugbank": "DB00170",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Glyburide",
+  "drugbank": "DB01016",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Cefixime",
+  "drugbank": "DB00671",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Buspirone",
+  "drugbank": "DB00490",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Sunitinib",
+  "drugbank": "DB01268",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Idarubicin",
+  "drugbank": "DB01177",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Alitretinoin",
+  "drugbank": "DB00523",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Mebendazole",
+  "drugbank": "DB00643",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Tretinoin",
+  "drugbank": "DB00755",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Tacrolimus",
+  "drugbank": "DB00864",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Nilotinib",
+  "drugbank": "DB04868",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Trametinib",
+  "drugbank": "DB08911",
+  "metaedge": "CdG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Clopidogrel",
+  "drugbank": "DB00758",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Isotretinoin",
+  "drugbank": "DB00982",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Glipizide",
+  "drugbank": "DB01067",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Hydrochlorothiazide",
+  "drugbank": "DB00999",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Loperamide",
+  "drugbank": "DB00836",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Afatinib",
+  "drugbank": "DB08916",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Dabrafenib",
+  "drugbank": "DB08912",
+  "metaedge": "CdG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Naloxone",
+  "drugbank": "DB01183",
+  "metaedge": "CbG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Gemcitabine",
+  "drugbank": "DB00441",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Irinotecan",
+  "drugbank": "DB00762",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Crizotinib",
+  "drugbank": "DB08865",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Butenafine",
+  "drugbank": "DB01091",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Erlotinib",
+  "drugbank": "DB00530",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Riboflavin",
+  "drugbank": "DB00140",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Biperiden",
+  "drugbank": "DB00810",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Sirolimus",
+  "drugbank": "DB00877",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ },
+ {
+  "target": "TLR4",
+  "target_entrez": 7099,
+  "compound": "Flunisolide",
+  "drugbank": "DB00180",
+  "metaedge": "CuG",
+  "evidence": 1,
+  "class": "docking-ready (direct binding)"
+ }
+]

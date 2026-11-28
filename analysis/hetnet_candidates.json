@@ -1,0 +1,113 @@
+{
+ "treating_atherosclerosis": [
+  {
+   "compound": "Niacin",
+   "id": "DB00627",
+   "metaedge": "CtD",
+   "count": 1
+  },
+  {
+   "compound": "Lovastatin",
+   "id": "DB00227",
+   "metaedge": "CtD",
+   "count": 1
+  },
+  {
+   "compound": "Pravastatin",
+   "id": "DB00175",
+   "metaedge": "CtD",
+   "count": 1
+  },
+  {
+   "compound": "Ezetimibe",
+   "id": "DB00973",
+   "metaedge": "CtD",
+   "count": 1
+  },
+  {
+   "compound": "Simvastatin",
+   "id": "DB00641",
+   "metaedge": "CtD",
+   "count": 1
+  },
+  {
+   "compound": "Rosuvastatin",
+   "id": "DB01098",
+   "metaedge": "CtD",
+   "count": 1
+  }
+ ],
+ "seed_gene_binders": {
+  "ACE2": [
+   {
+    "compound": "Moexipril",
+    "id": "DB00691",
+    "count": 1
+   },
+   {
+    "compound": "Lisinopril",
+    "id": "DB00722",
+    "count": 1
+   }
+  ],
+  "MAS1": [],
+  "FMO3": [
+   {
+    "compound": "Cimetidine",
+    "id": "DB00501",
+    "count": 1
+   },
+   {
+    "compound": "Vandetanib",
+    "id": "DB05294",
+    "count": 1
+   },
+   {
+    "compound": "Dasatinib",
+    "id": "DB01254",
+    "count": 1
+   },
+   {
+    "compound": "Olanzapine",
+    "id": "DB00334",
+    "count": 1
+   },
+   {
+    "compound": "Almotriptan",
+    "id": "DB00918",
+    "count": 1
+   },
+   {
+    "compound": "Dapsone",
+    "id": "DB00250",
+    "count": 1
+   },
+   {
+    "compound": "Voriconazole",
+    "id": "DB00582",
+    "count": 1
+   },
+   {
+    "compound": "Tamoxifen",
+    "id": "DB00675",
+    "count": 1
+   },
+   {
+    "compound": "Clozapine",
+    "id": "DB00363",
+    "count": 1
+   }
+  ],
+  "TLR4": [
+   {
+    "compound": "Naloxone",
+    "id": "DB01183",
+    "count": 1
+   }
+  ],
+  "FFAR3": [],
+  "FFAR2": [],
+  "CUTC": []
+ },
+ "expanded_binders_top": []
+}
